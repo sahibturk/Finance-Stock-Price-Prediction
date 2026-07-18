@@ -1,4 +1,4 @@
-# 📈 Real-World Data Project — Finance Domain
+# Real-World Data Project — Finance Domain
 ### Stock Price Analysis & Next-Day Closing Price Prediction
 
 Internship task submission: work on a domain-specific dataset (Finance) for applied learning — perform end-to-end data analysis and prediction, present findings with visualizations and conclusions.
@@ -16,14 +16,14 @@ stock-price-analysis-prediction/
     └── Stock_Price_Analysis_Prediction.ipynb   # Main end-to-end notebook (fully executed with outputs)
 ```
 
-## 🎯 Objective
+## Objective
 
 - Choose a domain-specific dataset → **Finance: daily stock prices** (TCS, INFY, RELIANCE)
 - Perform end-to-end data analysis **and** prediction (next-day closing price)
 - Present findings with visualizations and conclusions
 - Apply core data science skills (cleaning, EDA, feature engineering, modeling, evaluation) in a real-world context
 
-## 🗂️ About the Dataset
+## About the Dataset
 
 `stock_prices_raw.csv` is a **synthetically generated but realistic** daily OHLCV (Open, High, Low, Close, Volume) dataset for 3 NSE-style tickers over **2022–2025 (~3,000 rows)**, built using Geometric Brownian Motion with realistic drift, volatility, and occasional volatility shocks (simulating market events) — so it behaves statistically like real stock data.
 
@@ -36,7 +36,7 @@ Like real market data feeds, it also includes:
 
 The dataset can be regenerated any time by running `data/generate_dataset.py`.
 
-## 🔬 Analysis & Modeling Workflow (Notebook)
+## Analysis & Modeling Workflow (Notebook)
 
 1. **Data Loading**
 2. **Data Quality Check & Cleaning** — duplicates, missing values (forward/backward fill within each ticker), chronological sorting
@@ -47,7 +47,7 @@ The dataset can be regenerated any time by running `data/generate_dataset.py`.
 7. **Model Evaluation** — MAE, RMSE, R², MAPE; actual vs predicted plots per stock; feature importance
 8. **Findings & Conclusions** — including honest limitations of the approach
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3
 - Pandas, NumPy — data manipulation & time-series handling
@@ -55,7 +55,7 @@ The dataset can be regenerated any time by running `data/generate_dataset.py`.
 - Scikit-learn — Linear Regression, Random Forest, evaluation metrics
 - Jupyter Notebook
 
-## ▶️ How to Run
+## How to Run
 
 ```bash
 # 1. Clone this repository
@@ -78,7 +78,7 @@ jupyter notebook notebooks/Stock_Price_Analysis_Prediction.ipynb
 
 The notebook in this repo is already fully executed — all charts, tables, and model outputs are visible directly on GitHub without needing to re-run anything.
 
-## 📌 Key Findings (Summary)
+## Key Findings (Summary)
 
 - Yesterday's closing price and short-term moving averages (MA5, MA10) are by far the strongest predictors of tomorrow's close — real stock prices are heavily autocorrelated in the short term.
 - Random Forest slightly outperforms Linear Regression (lower RMSE/MAPE), pointing to mild non-linear interactions between volatility and momentum.
@@ -90,3 +90,4 @@ Full metrics, charts, and a detailed discussion (including limitations of predic
 ## 👤 Author
 
 Prepared as part of internship real-world data project submission.
+Mohd Sahib Raza
